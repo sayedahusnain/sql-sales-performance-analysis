@@ -1,0 +1,25 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Wireless Mouse,Electronics,450,180
+2,Bluetooth Speaker,Electronics,1800,900
+3,Headphones,Electronics,2200,1100
+4,USB-C Hub,Electronics,1600,750
+5,Webcam,Electronics,2500,1400
+6,Keyboard,Electronics,1200,550
+7,Mixer Grinder,Home & Kitchen,3200,2100
+8,Water Bottle,Home & Kitchen,500,180
+9,Air Fryer,Home & Kitchen,6500,4300
+10,Cookware Set,Home & Kitchen,2800,1600
+11,Desk Lamp,Home & Kitchen,900,350
+12,Storage Organizer,Home & Kitchen,750,280
+13,Backpack,Fashion,1400,650
+14,Running Shoes,Fashion,3500,1900
+15,Cotton T-Shirt,Fashion,650,220
+16,Denim Jeans,Fashion,1800,850
+17,Wrist Watch,Fashion,2400,1200
+18,Wallet,Fashion,700,250
+19,SQL for Beginners,Books,550,180
+20,Python Handbook,Books,750,260
+21,Data Analytics Guide,Books,900,320
+22,Business Statistics,Books,680,240
+23,Power BI Essentials,Books,820,290
+24,Storytelling with Data,Books,950,350
