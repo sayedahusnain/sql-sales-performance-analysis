@@ -1,8 +1,8 @@
-SQL Sales Performance Analysis
+Sales Performance Analysis
 
 Project Overview
 
-This project focuses on analysing sales data using MySQL to identify business trends, understand customer purchasing behaviour, evaluate product performance, and measure profitability.
+This project focuses on analysing sales data using MySQL and Power BI to identify business trends, understand customer purchasing behaviour, evaluate product performance, and measure profitability.
 
 The analysis was performed using relational datasets containing customer, product, order, and order detail information. SQL queries were used to extract meaningful insights and support data-driven business decisions.
 
@@ -22,6 +22,7 @@ Tools & Technologies
 - SQL Concepts: SELECT, WHERE, INNER JOIN, GROUP BY, ORDER BY, SUM(), COUNT(), DATE_FORMAT()
 - Analysis: Sales Analysis, Customer Analysis, Product Analysis, Profitability Analysis
 - Version Control: GitHub
+- Power BI: For Dashboard Analysis
 
 Dataset Description
 
@@ -93,6 +94,12 @@ Key Findings:
 | Running Shoes | ₹38,075 |
 | Air Fryer | ₹33,575 |
 
+
+Dashboard
+
+<img width="1317" height="727" alt="image" src="https://github.com/user-attachments/assets/fa892bec-c130-4821-9438-27e217cddc3b" />
+
+
 Business Insight: Prioritising high-profit products and monitoring product costs can help improve business profitability.
 
 Note: Gross profit calculations exclude operating expenses and shipping costs. They should not be interpreted as net profit.
@@ -135,10 +142,11 @@ The repository contains:
 - Monthly revenue trend analysis.
 - Product profitability analysis.
 - Four original CSV datasets.
+- Dashboard.
 
 Conclusion
 
-This project demonstrates the practical application of SQL in analysing business sales data and extracting meaningful insights.
+This project demonstrates the practical application of SQL in analysing business sales data and extracting meaningful insights with KPI's through Power BI.
 
 Through customer, product, geographical, monthly and profitability analysis, the project highlights how data can support better business decisions, identify growth opportunities and improve overall sales performance.
 
